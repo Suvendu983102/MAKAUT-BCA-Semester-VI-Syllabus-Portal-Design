@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAKAUT BCA Semester VI - Syllabus Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>MAKAUT BCA</h1>
+                    <p>Semester VI Portal</p>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#dashboard" class="nav-link active">
+                    <i class="fas fa-home"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#subjects" class="nav-link">
+                    <i class="fas fa-book"></i>
+                    <span>Subjects</span>
+                </a>
+                <a href="#syllabus" class="nav-link">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Syllabus</span>
+                </a>
+                <a href="#resources" class="nav-link">
+                    <i class="fas fa-download"></i>
+                    <span>Resources</span>
+                </a>
+                <a href="#progress" class="nav-link">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Progress</span>
+                </a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="btn-notification">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </button>
+                <button class="btn-theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">
+                        <span class="highlight">MAKAUT</span> BCA Semester VI
+                    </h2>
+                    <p class="hero-subtitle">
+                        Complete Syllabus Portal for Advanced Java, Unix & Networking
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>30 Hours</h3>
+                                <p>Theory per Subject</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <h3>14 Credits</h3>
+                                <p>Total Semester</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <div>
+                                <h3>3 Projects</h3>
+                                <p>Practical Case Studies</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card" id="floating-card-1">
+                        <i class="fab fa-java"></i>
+                        <h4>Advanced Java</h4>
+                    </div>
+                    <div class="floating-card" id="floating-card-2">
+                        <i class="fab fa-linux"></i>
+                        <h4>Unix & Shell</h4>
+                    </div>
+                    <div class="floating-card" id="floating-card-3">
+                        <i class="fas fa-network-wired"></i>
+                        <h4>Networking</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard -->
+        <section id="dashboard" class="dashboard-section">
+            <div class="section-header">
+                <h2 class="section-title">Academic Dashboard</h2>
+                <p class="section-subtitle">Track your progress and upcoming deadlines</p>
+            </div>
+            
+            <div class="dashboard-grid">
+                <!-- Subject Cards -->
+                <div class="subject-card card-3d">
+                    <div class="card-header">
+                        <div class="subject-icon">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <div class="subject-info">
+                            <h3>BCAC601</h3>
+                            <p>Advanced Java with Web Application</p>
+                        </div>
+                        <span class="credit-badge">5 Credits</span>
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span>Completion</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="module-stats">
+                            <div class="stat">
+                                <i class="fas fa-book"></i>
+                                <div>
+                                    <h4>6 Modules</h4>
+                                    <p>Topics Covered</p>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <h4>12 Labs</h4>
+                                    <p>Practical Sessions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <button class="btn-card">
+                            <i class="fas fa-play-circle"></i>
+                            Start Learning
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="subject-card card-3d">
+                    <div class="card-header">
+                        <div class="subject-icon">
+                            <i class="fab fa-linux"></i>
+                        </div>
+                        <div class="subject-info">
+                            <h3>BCAC602</h3>
+                            <p>Unix & Shell Programming</p>
+                        </div>
+                        <span class="credit-badge">5 Credits</span>
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span>Completion</span>
+                                <span>45%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="module-stats">
+                            <div class="stat">
+                                <i class="fas fa-terminal"></i>
+                                <div>
+                                    <h4>8 Modules</h4>
+                                    <p>Topics Covered</p>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-file-code"></i>
+                                <div>
+                                    <h4>15 Scripts</h4>
+                                    <p>Shell Programs</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <button class="btn-card">
+                            <i class="fas fa-play-circle"></i>
+                            Start Learning
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="subject-card card-3d">
+                    <div class="card-header">
+                        <div class="subject-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <div class="subject-info">
+                            <h3>BCAC603</h3>
+                            <p>Networking</p>
+                        </div>
+                        <span class="credit-badge">4 Credits</span>
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span>Completion</span>
+                                <span>25%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 25%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="module-stats">
+                            <div class="stat">
+                                <i class="fas fa-layer-group"></i>
+                                <div>
+                                    <h4>7 Modules</h4>
+                                    <p>Topics Covered</p>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-server"></i>
+                                <div>
+                                    <h4>8 Simulations</h4>
+                                    <p>Network Labs</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <button class="btn-card">
+                            <i class="fas fa-play-circle"></i>
+                            Start Learning
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Upcoming Deadlines -->
+                <div class="deadlines-card card-3d">
+                    <div class="card-header">
+                        <h3><i class="fas fa-calendar-alt"></i> Upcoming Deadlines</h3>
+                    </div>
+                    
+                    <div class="deadline-list">
+                        <div class="deadline-item">
+                            <div class="deadline-date">
+                                <span class="date-day">15</span>
+                                <span class="date-month">JAN</span>
+                            </div>
+                            <div class="deadline-info">
+                                <h4>Java Project Submission</h4>
+                                <p>Online Bookstore Application</p>
+                            </div>
+                            <span class="deadline-status urgent">Urgent</span>
+                        </div>
+                        
+                        <div class="deadline-item">
+                            <div class="deadline-date">
+                                <span class="date-day">22</span>
+                                <span class="date-month">JAN</span>
+                            </div>
+                            <div class="deadline-info">
+                                <h4>Unix Shell Scripts</h4>
+                                <p>System Monitoring Tool</p>
+                            </div>
+                            <span class="deadline-status warning">1 Week</span>
+                        </div>
+                        
+                        <div class="deadline-item">
+                            <div class="deadline-date">
+                                <span class="date-day">30</span>
+                                <span class="date-month">JAN</span>
+                            </div>
+                            <div class="deadline-info">
+                                <h4>Networking Assignment</h4>
+                                <p>Subnetting Problems</p>
+                            </div>
+                            <span class="deadline-status normal">2 Weeks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Syllabus Details -->
+        <section id="syllabus" class="syllabus-section">
+            <div class="section-header">
+                <h2 class="section-title">Detailed Syllabus</h2>
+                <p class="section-subtitle">Complete module-wise breakdown with marks distribution</p>
+            </div>
+            
+            <div class="syllabus-tabs">
+                <div class="tab-header">
+                    <button class="tab-btn active" data-tab="java">
+                        <i class="fab fa-java"></i> Advanced Java
+                    </button>
+                    <button class="tab-btn" data-tab="unix">
+                        <i class="fab fa-linux"></i> Unix & Shell
+                    </button>
+                    <button class="tab-btn" data-tab="networking">
+                        <i class="fas fa-network-wired"></i> Networking
+                    </button>
+                </div>
+                
+                <div class="tab-content">
+                    <!-- Java Syllabus -->
+                    <div class="tab-pane active" id="java-tab">
+                        <div class="module-table">
+                            <div class="table-header">
+                                <div class="col-module">Module</div>
+                                <div class="col-hours">Hours</div>
+                                <div class="col-marks">Marks</div>
+                                <div class="col-topics">Topics Covered</div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M1</strong>
+                                    <span>Java EE Introduction</span>
+                                </div>
+                                <div class="col-hours">3</div>
+                                <div class="col-marks">5</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Java EE Architecture</span>
+                                    <span class="topic-tag">Java SE vs Java EE</span>
+                                    <span class="topic-tag">JDBC, JSP, Servlets</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M2</strong>
+                                    <span>JDBC</span>
+                                </div>
+                                <div class="col-hours">9</div>
+                                <div class="col-marks">12</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">JDBC Drivers</span>
+                                    <span class="topic-tag">SQL Queries</span>
+                                    <span class="topic-tag">Transaction Management</span>
+                                    <span class="topic-tag">Batch Processing</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M3</strong>
+                                    <span>Java Server Pages</span>
+                                </div>
+                                <div class="col-hours">12</div>
+                                <div class="col-marks">15</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">JSP Lifecycle</span>
+                                    <span class="topic-tag">JSP Directives</span>
+                                    <span class="topic-tag">JSTL Tags</span>
+                                    <span class="topic-tag">Custom Tags</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M4</strong>
+                                    <span>Servlets</span>
+                                </div>
+                                <div class="col-hours">12</div>
+                                <div class="col-marks">15</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Servlet Lifecycle</span>
+                                    <span class="topic-tag">Session Management</span>
+                                    <span class="topic-tag">Filters</span>
+                                    <span class="topic-tag">File Upload</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M5</strong>
+                                    <span>MVC Architecture</span>
+                                </div>
+                                <div class="col-hours">4</div>
+                                <div class="col-marks">12</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">JSP + Servlets</span>
+                                    <span class="topic-tag">Model-View-Controller</span>
+                                    <span class="topic-tag">Request Forwarding</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M6</strong>
+                                    <span>Hibernate Framework</span>
+                                </div>
+                                <div class="col-hours">5</div>
+                                <div class="col-marks">11</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">ORM vs JDBC</span>
+                                    <span class="topic-tag">Hibernate Config</span>
+                                    <span class="topic-tag">CRUD Operations</span>
+                                    <span class="topic-tag">HQL Basics</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="practical-box">
+                            <h4><i class="fas fa-flask"></i> Practical Lab: BCAC691</h4>
+                            <div class="case-studies">
+                                <div class="case-study">
+                                    <h5>Case Study 1: Online Bookstore</h5>
+                                    <ul>
+                                        <li><i class="fas fa-check"></i> Servlet Basics</li>
+                                        <li><i class="fas fa-check"></i> Session Management</li>
+                                        <li><i class="fas fa-check"></i> JDBC Integration</li>
+                                        <li><i class="fas fa-check"></i> MVC Pattern</li>
+                                    </ul>
+                                </div>
+                                <div class="case-study">
+                                    <h5>Case Study 2: Employee Management</h5>
+                                    <ul>
+                                        <li><i class="fas fa-check"></i> Login Authentication</li>
+                                        <li><i class="fas fa-check"></i> CRUD Operations</li>
+                                        <li><i class="fas fa-check"></i> Email Notification</li>
+                                        <li><i class="fas fa-check"></i> Tomcat Deployment</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Unix Syllabus (Hidden by default) -->
+                    <div class="tab-pane" id="unix-tab">
+                        <div class="module-table">
+                            <div class="table-header">
+                                <div class="col-module">Module</div>
+                                <div class="col-hours">Hours</div>
+                                <div class="col-marks">Marks</div>
+                                <div class="col-topics">Topics Covered</div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M1</strong>
+                                    <span>Unix Introduction</span>
+                                </div>
+                                <div class="col-hours">2</div>
+                                <div class="col-marks">5</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">POSIX Standards</span>
+                                    <span class="topic-tag">Unix vs Linux</span>
+                                    <span class="topic-tag">Unix Architecture</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M2</strong>
+                                    <span>File Commands</span>
+                                </div>
+                                <div class="col-hours">8</div>
+                                <div class="col-marks">12</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Directory Operations</span>
+                                    <span class="topic-tag">File Permissions</span>
+                                    <span class="topic-tag">Hard & Soft Links</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M3</strong>
+                                    <span>Text Processing</span>
+                                </div>
+                                <div class="col-hours">7</div>
+                                <div class="col-marks">14</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">cut, paste, sort</span>
+                                    <span class="topic-tag">uniq, tr commands</span>
+                                    <span class="topic-tag">File Comparison</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M4</strong>
+                                    <span>VI Editor</span>
+                                </div>
+                                <div class="col-hours">2</div>
+                                <div class="col-marks">5</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Modes in VI</span>
+                                    <span class="topic-tag">Text Editing</span>
+                                    <span class="topic-tag">Search & Replace</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M5</strong>
+                                    <span>grep & awk</span>
+                                </div>
+                                <div class="col-hours">8</div>
+                                <div class="col-marks">15</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Pattern Searching</span>
+                                    <span class="topic-tag">awk Programming</span>
+                                    <span class="topic-tag">Built-in Functions</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M6</strong>
+                                    <span>Process Management</span>
+                                </div>
+                                <div class="col-hours">8</div>
+                                <div class="col-marks">9</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Process States</span>
+                                    <span class="topic-tag">fork(), wait()</span>
+                                    <span class="topic-tag">Zombie Processes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Networking Syllabus (Hidden by default) -->
+                    <div class="tab-pane" id="networking-tab">
+                        <div class="module-table">
+                            <div class="table-header">
+                                <div class="col-module">Module</div>
+                                <div class="col-hours">Hours</div>
+                                <div class="col-marks">Marks</div>
+                                <div class="col-topics">Topics Covered</div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M1</strong>
+                                    <span>Introduction</span>
+                                </div>
+                                <div class="col-hours">6</div>
+                                <div class="col-marks">6</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Network Topologies</span>
+                                    <span class="topic-tag">OSI & TCP/IP</span>
+                                    <span class="topic-tag">LAN, MAN, WAN</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M2</strong>
+                                    <span>Physical Layer</span>
+                                </div>
+                                <div class="col-hours">10</div>
+                                <div class="col-marks">12</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Transmission Media</span>
+                                    <span class="topic-tag">Encoding Schemes</span>
+                                    <span class="topic-tag">Multiplexing</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M3</strong>
+                                    <span>Data Link Layer</span>
+                                </div>
+                                <div class="col-hours">11</div>
+                                <div class="col-marks">15</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Error Detection</span>
+                                    <span class="topic-tag">Flow Control</span>
+                                    <span class="topic-tag">Multiple Access</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M4</strong>
+                                    <span>Network Layer</span>
+                                </div>
+                                <div class="col-hours">10</div>
+                                <div class="col-marks">12</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">Routing Algorithms</span>
+                                    <span class="topic-tag">IP Addressing</span>
+                                    <span class="topic-tag">Subnetting</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M5</strong>
+                                    <span>Transport Layer</span>
+                                </div>
+                                <div class="col-hours">8</div>
+                                <div class="col-marks">10</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">TCP & UDP</span>
+                                    <span class="topic-tag">Port Addressing</span>
+                                    <span class="topic-tag">Congestion Control</span>
+                                </div>
+                            </div>
+                            
+                            <div class="table-row">
+                                <div class="col-module">
+                                    <strong>M6</strong>
+                                    <span>Application Layer</span>
+                                </div>
+                                <div class="col-hours">8</div>
+                                <div class="col-marks">10</div>
+                                <div class="col-topics">
+                                    <span class="topic-tag">HTTP, FTP, SMTP</span>
+                                    <span class="topic-tag">DNS, SSH</span>
+                                    <span class="topic-tag">Network Applications</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Resources -->
+        <section id="resources" class="resources-section">
+            <div class="section-header">
+                <h2 class="section-title">Learning Resources</h2>
+                <p class="section-subtitle">Recommended textbooks, videos, and study materials</p>
+            </div>
+            
+            <div class="resources-grid">
+                <div class="resource-card card-3d">
+                    <div class="resource-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Textbooks</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>Java Programming for IoT</strong>
+                            <span>Khanna Publishing House</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Unix Shell Programming</strong>
+                            <span>BPB Publications</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Computer Networks</strong>
+                            <span>Tanenbaum, 5th Ed.</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Java Servlet & JSP</strong>
+                            <span>Wrox Press</span>
+                        </div>
+                    </div>
+                    <button class="btn-resource">
+                        <i class="fas fa-external-link-alt"></i>
+                        View All Books
+                    </button>
+                </div>
+                
+                <div class="resource-card card-3d">
+                    <div class="resource-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Lectures</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>Java EE Complete Course</strong>
+                            <span>12 Hours • Advanced</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Unix Command Line</strong>
+                            <span>8 Hours • Beginner</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Networking Fundamentals</strong>
+                            <span>10 Hours • Intermediate</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Web App Development</strong>
+                            <span>15 Hours • Projects</span>
+                        </div>
+                    </div>
+                    <button class="btn-resource">
+                        <i class="fas fa-play-circle"></i>
+                        Watch Now
+                    </button>
+                </div>
+                
+                <div class="resource-card card-3d">
+                    <div class="resource-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Code Repository</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <strong>Java Web App Examples</strong>
+                            <span>50+ Code Samples</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Shell Script Collection</strong>
+                            <span>30+ Useful Scripts</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Network Simulations</strong>
+                            <span>Packet Tracer Files</span>
+                        </div>
+                        <div class="resource-item">
+                            <strong>Project Templates</strong>
+                            <span>Ready-to-use Code</span>
+                        </div>
+                    </div>
+                    <button class="btn-resource">
+                        <i class="fab fa-github"></i>
+                        Browse Code
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Tracker -->
+        <section id="progress" class="progress-section">
+            <div class="section-header">
+                <h2 class="section-title">Learning Progress</h2>
+                <p class="section-subtitle">Track your semester progress and achievements</p>
+            </div>
+            
+            <div class="progress-container">
+                <div class="progress-chart">
+                    <div class="chart-header">
+                        <h3>Overall Semester Progress</h3>
+                        <div class="chart-legend">
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: #ff4081;"></span>
+                                <span>Java (70%)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: #00bcd4;"></span>
+                                <span>Unix (45%)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: #4caf50;"></span>
+                                <span>Networking (25%)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chart-body">
+                        <div class="circular-progress" id="java-progress" data-percent="70">
+                            <div class="progress-circle">
+                                <div class="progress-value">70%</div>
+                            </div>
+                            <div class="progress-label">Java</div>
+                        </div>
+                        
+                        <div class="circular-progress" id="unix-progress" data-percent="45">
+                            <div class="progress-circle">
+                                <div class="progress-value">45%</div>
+                            </div>
+                            <div class="progress-label">Unix</div>
+                        </div>
+                        
+                        <div class="circular-progress" id="networking-progress" data-percent="25">
+                            <div class="progress-circle">
+                                <div class="progress-value">25%</div>
+                            </div>
+                            <div class="progress-label">Networking</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="achievements-box">
+                    <h3><i class="fas fa-trophy"></i> Recent Achievements</h3>
+                    <div class="achievements-list">
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Java Servlet Master</h4>
+                                <p>Completed 10 servlet programs</p>
+                                <span class="achievement-date">Jan 10, 2024</span>
+                            </div>
+                        </div>
+                        
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-terminal"></i>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Shell Script Expert</h4>
+                                <p>Wrote 5 complex shell scripts</p>
+                                <span class="achievement-date">Jan 8, 2024</span>
+                            </div>
+                        </div>
+                        
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Network Fundamentals</h4>
+                                <p>Completed OSI/TCP-IP modules</p>
+                                <span class="achievement-date">Jan 5, 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h3>MAKAUT BCA</h3>
+                        <p>Semester VI Portal</p>
+                    </div>
+                </div>
+                <p class="footer-description">
+                    Official syllabus portal for Maulana Abul Kalam Azad University of Technology, West Bengal.
+                    Effective from 2023-24 academic sessions.
+                </p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#dashboard"><i class="fas fa-chevron-right"></i> Dashboard</a></li>
+                    <li><a href="#syllabus"><i class="fas fa-chevron-right"></i> Syllabus</a></li>
+                    <li><a href="#resources"><i class="fas fa-chevron-right"></i> Resources</a></li>
+                    <li><a href="#progress"><i class="fas fa-chevron-right"></i> Progress</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Subjects</h4>
+                <ul class="footer-links">
+                    <li><a href="#java"><i class="fab fa-java"></i> Advanced Java</a></li>
+                    <li><a href="#unix"><i class="fab fa-linux"></i> Unix & Shell</a></li>
+                    <li><a href="#networking"><i class="fas fa-network-wired"></i> Networking</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>University Info</h4>
+                <div class="university-info">
+                    <p><i class="fas fa-university"></i> Formerly West Bengal University of Technology</p>
+                    <p><i class="fas fa-calendar-alt"></i> Effective: 2023-24 Sessions</p>
+                    <p><i class="fas fa-graduation-cap"></i> Total Credits: 14</p>
+                    <p><i class="fas fa-clock"></i> Semester: VI</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2024 MAKAUT BCA Semester VI Syllabus Portal. All rights reserved.</p>
+            <p>This portal is for educational purposes. Official syllabus content belongs to MAKAUT, WB.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
